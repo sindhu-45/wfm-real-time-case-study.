@@ -1,0 +1,6 @@
+Agent_ID,Scheduled_Hours,Actual_Worked_Hours,Calls_Handled,Total_Handle_Time_Min
+A1,8,7.5,90,450
+A2,8,6.5,70,420
+A3,8,8,110,550
+A4,8,7,85,480
+A5,8,6,60,360
